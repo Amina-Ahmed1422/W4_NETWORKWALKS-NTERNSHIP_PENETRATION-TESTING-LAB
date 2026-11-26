@@ -1,0 +1,2 @@
+# W4_NETWORKWALKS-NTERNSHIP_PENETRATION-TESTING-LAB
+A black-box penetration test was carried out against medirozahospital.com, a simulated hospital web application provided by Networkwalks  Academy as the week 4 capstone's authorized training target .The engagement was scoped around four project milestine (M1-M4),and every observation below was independently confirmed with screenshot evidence before
